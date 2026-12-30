@@ -3,6 +3,12 @@
 I'm a software engineer building backend services, data platforms, and cloud
 infrastructure with Python and Go.
 
+## PL Job Search
+
+[PL Job Search](https://github.com/nudam00/pl-job-search) is a public Python
+tool that collects offers from Polish job boards and scores them against a PDF
+CV using OpenAI models.
+
 ## Specula Sol
 
 Specula Sol is my private R&D project: an end-to-end data, ML, and automated
@@ -32,4 +38,4 @@ and operational details.
 At GSK, I build internal Python and Go services on Google Cloud, including APIs
 for scientific workloads and data-oriented applications. My work also covers
 migration tooling, legacy-system modernization, CI/CD, observability, and
-technical ownership of application used by hundreds of users.
+technical ownership of an application used by hundreds of users.
